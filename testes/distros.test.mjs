@@ -1,0 +1,5 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import { NOS, distros, caminho, peso, FAMILIAS } from '../js/distros.js';
+test('todo galho sai de um galho que existe e chega ao Linux', () => { for (const n of NOS) { assert.equal(caminho(n.id)[0].id, 'linux', n.id); assert.ok(FAMILIAS[n.familia]); } });
+test('são 16 distros, uma atual, todas com texto', () => { assert.equal(distros.length, 16); assert.equal(distros.filter(n => n.atual).length, 1); assert.ok(distros.every(n => n.oque)); });
+test('a grossura soma as pontas', () => { assert.equal(peso('ubuntu'), 3); assert.equal(peso('linux'), NOS.filter(n => !NOS.some(f => f.pai === n.id)).length); });
+test('nenhum fruto encosta em outro nem sai do desenho', () => { for (const [k, L, A] of [['a', 1200, 900], ['b', 700, 1100]]) for (const n of distros) { const [x, y] = n[k]; assert.ok(x > 60 && x < L - 60 && y > 60 && y < A - 60, n.id); for (const o of distros) if (o !== n) assert.ok(Math.hypot(x - o[k][0], y - o[k][1]) > 105, `${k} ${n.id} ${o.id}`); } });

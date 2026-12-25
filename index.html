@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Árvore das distros: Adam Gabriel Garcia de Souza</title>
+<meta name="description" content="As 16 distros Linux por onde Adam Gabriel já passou, penduradas na árvore da família de cada uma.">
+<meta name="theme-color" content="#090b0f">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/tema.css">
+<link rel="stylesheet" href="css/styles.css">
+<script>
+  /* Aplica o tema salvo antes da primeira pintura; a chave é a mesma do portfólio e do blog. */
+  (function () { var t = null; try { t = localStorage.getItem('tema-preferido'); } catch (e) {} document.documentElement.setAttribute('data-theme', t || 'dark'); })();
+</script>
+</head>
+<body>
+<header class="site-header"><div class="container">
+  <a class="brand" href="./"><span class="logo" aria-hidden="true">D</span>Adam Gabriel — Distros</a>
+  <nav class="nav-links" aria-label="Meus sites"><a href="../minha-mesa/">Mesa</a><a href="./" aria-current="page">Distros</a><a href="../estratos-de-estudo/">Estudos</a><a href="../curriculo-terminal/">Currículo</a><a href="../rio-acima/">Rio</a><a href="../raio-x/">Raio-X</a><a href="../sistema-solar/">Sistema</a><a href="https://adamgabriel1.github.io/portfolio/">Portfólio</a><button id="theme-toggle" class="icon-btn" type="button" aria-label="Ativar tema claro">☀</button></nav>
+</div></header>
+<main>
+  <div class="lado">
+    <h1>Árvore das distros</h1>
+    <p>Sou Adam Gabriel, e já passei por 16 distros Linux. Cada fruto é uma delas, no galho de onde ela veio. Quanto maior, mais eu gosto.</p>
+    <section id="ficha" class="card" aria-live="polite"></section>
+    <noscript><p>A árvore precisa de JavaScript. As distros também estão no <a href="https://github.com/AdamGabriel1">meu perfil</a>.</p></noscript>
+      </div>
+  <div id="arvore"><svg id="desenho" aria-hidden="true"></svg><div id="frutos"></div></div>
+</main>
+<script type="module" src="js/pagina.js"></script>
+<script type="module" src="js/tema.js"></script>
+</body>
+</html>
